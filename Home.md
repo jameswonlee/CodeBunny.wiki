@@ -6,5 +6,7 @@
 
 [Features List](https://github.com/jameswonlee/CodeBunny/wiki/Features-List)
 
+[Redux Store Shape](https://github.com/jameswonlee/CodeBunny/wiki/Redux-Store-Shape)
+
 
 
