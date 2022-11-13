@@ -1,58 +1,101 @@
-```
+```js
 store = {
-  session: {},
-  spots: {
-    allSpots: {
-      [spotId]: {
-        spotData,
-      },
-    },
-    singleSpot: {
-      spotData,
-      SpotImages: [imagesData],
-      Owner: {
-        ownerData,
-      },
-    },
-  },
-  reviews: {
-    spot: {
-      [reviewId]: {
-        reviewData,
-        User: {
-          userData,
+    session: {},
+    users: {
+        allUsers: {
+            [userId]: {
+                usersData
+            }
         },
-        ReviewImages: [imagesData],
-      },
-      optionalOrderedList: [],
+        singleUser: {
+            [userId]: {
+                userData
+            },
+            Coder: {
+                coderData
+            }
+        }
     },
-    user: {
-      [reviewId]: {
-        reviewData,
-        User: {
-          userData,
+    coders: {
+        allCoders: {
+            [coderId]: {
+                codersData
+            }
         },
-        Spot: {
-          spotData,
+        singleCoder: {
+            [coderId]: {
+                coderData
+            },
+            User: {
+                userData
+            },
+            Skills: {
+                skillsData
+            },
+            Projects: {
+                projectsData
+            },
+            Reviews: {
+                reviewsData
+            }
+        }
+    },
+    skills: {
+        allSkills: {
+            [skillId]: {
+                skillsData
+            }
         },
-        ReviewImages: [imagesData],
-      },
+        singleSkill: {
+            [skillId]: {
+                skillData
+            }
+        }
     },
-  },
-  bookings: {
-    user: {
-      [bookingId]: {
-        bookingData,
-        Spot: {
-          spotData,
+    projects: {
+        allProjects: {
+            [projectId]: {
+                projectsData
+            }
         },
-      },
+        singleProject: {
+            [projectId]: {
+                projectData
+            },
+            User: {
+                userData
+            },
+            Coder: {
+                coderData
+            },
+            Skills: {
+                skillsData
+            }
+        }
     },
-    spot: {
-      [bookingId]: {
-        bookingData,
-      },
+    reviews: {
+        allReviews: {
+            [reviewId]: {
+                reviewsData
+            }
+        },
+        singleReview: {
+            [reviewId]: {
+                reviewData
+            },
+            User: {
+                userData
+            },
+            Coder: {
+                coderData
+            }
+        }
     },
-  },
-};
+    searchBar: {
+        results: {
+            // Need to fill in this value
+            resultsData
+        }
+    }
+}
 ```
