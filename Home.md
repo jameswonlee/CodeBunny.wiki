@@ -2,8 +2,7 @@
 
 [API Routes](https://github.com/jameswonlee/CodeBunny/wiki/API-Routes)
 
-[https://github.com/jameswonlee/CodeBunny/wiki/Database-Schema](Database Schema)
-
+[Database Schema](https://github.com/jameswonlee/CodeBunny/wiki/Database-Schema)
 
 
 
