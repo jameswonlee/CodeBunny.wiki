@@ -1,1 +1,1 @@
-Test
+![Database Schema](https://raw.githubusercontent.com/jameswonlee/CodeBunny/dev/assets/database-schema.png)
