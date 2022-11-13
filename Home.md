@@ -4,5 +4,7 @@
 
 [Database Schema](https://github.com/jameswonlee/CodeBunny/wiki/Database-Schema)
 
+[Features List](https://github.com/jameswonlee/CodeBunny/wiki/Features-List)
+
 
 
