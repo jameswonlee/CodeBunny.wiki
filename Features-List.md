@@ -1,5 +1,3 @@
-🚧🚧 This page is under construction 🚧🚧
-
 # User Authentication
 * Users are able to create an account using their first name, last name, email address, username, and password.
 * Users are able to log into their account using valid credentials.
