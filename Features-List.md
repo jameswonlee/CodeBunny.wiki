@@ -11,7 +11,7 @@
 # Projects
 * Users can view their scheduled projects as well as their completed projects.
 * Users can create a new project with a Coder based on the coder's availability, daily rate, and areas of expertise.
-* Users can edit their project name, project details, and start and end dates.
+* Users can make edits to their project name, project details, and start and end dates.
 * Users can delete their project at anytime.
 
 # Reviews
