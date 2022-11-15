@@ -90,12 +90,6 @@ store = {
                 coderData
             }
         }
-    },
-    searchBar: {
-        results: {
-            // Need to fill in this value
-            resultsData
-        }
     }
 }
 ```
