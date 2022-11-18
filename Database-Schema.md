@@ -1,1 +1,1 @@
-![Database Schema](https://github.com/jameswonlee/CodeBunny/blob/james/assets/database-schema.png)
+![Database Schema](https://github.com/jameswonlee/CodeBunny/blob/main/assets/database-schema.png)
