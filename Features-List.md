@@ -7,8 +7,6 @@
 
 <img width="322" alt="Screen Shot 2022-11-21 at 6 59 10 AM" src="https://user-images.githubusercontent.com/85444662/203097729-167632af-b455-4232-bf8a-6dbb5264eb02.png">
 
-![Screen Shot 2022-11-21 at 7 54 53 AM](https://user-images.githubusercontent.com/85444662/203099939-360ee38f-b357-488d-a3f6-9a2ba7698aab.png)
-
 <img width="1239" alt="Screen Shot 2022-11-21 at 6 58 58 AM" src="https://user-images.githubusercontent.com/85444662/203097750-429b0d1c-f427-4901-a741-1dd3e89010fa.png">
 <img width="1226" alt="Screen Shot 2022-11-21 at 6 59 17 AM" src="https://user-images.githubusercontent.com/85444662/203097768-316c0b12-33a5-4baf-9b22-e69b41ff24a6.png">
 
