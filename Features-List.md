@@ -6,6 +6,7 @@
 <img width="1239" alt="Screen Shot 2022-11-21 at 6 58 47 AM" src="https://user-images.githubusercontent.com/85444662/203097698-100b88dc-4578-4332-9e48-d3fd217af121.png">
 <img width="322" alt="Screen Shot 2022-11-21 at 6 59 10 AM" src="https://user-images.githubusercontent.com/85444662/203097729-167632af-b455-4232-bf8a-6dbb5264eb02.png">
 <img width="1089" alt="Screen Shot 2022-11-21 at 7 00 35 AM" src="https://user-images.githubusercontent.com/85444662/203098348-da8765ec-9d6d-4c52-9677-8f7d8eb1e95c.png">
+![Screen Shot 2022-11-21 at 7 54 53 AM](https://user-images.githubusercontent.com/85444662/203099939-360ee38f-b357-488d-a3f6-9a2ba7698aab.png)
 <img width="1061" alt="Screen Shot 2022-11-21 at 7 01 22 AM" src="https://user-images.githubusercontent.com/85444662/203098375-694024ca-b9a0-4a8f-8b98-04d4d14eb538.png">
 <img width="1239" alt="Screen Shot 2022-11-21 at 6 58 58 AM" src="https://user-images.githubusercontent.com/85444662/203097750-429b0d1c-f427-4901-a741-1dd3e89010fa.png">
 <img width="1226" alt="Screen Shot 2022-11-21 at 6 59 17 AM" src="https://user-images.githubusercontent.com/85444662/203097768-316c0b12-33a5-4baf-9b22-e69b41ff24a6.png">
@@ -35,6 +36,9 @@
 * Users can delete a review they have written.
 <img width="1233" alt="Screen Shot 2022-11-21 at 6 59 40 AM" src="https://user-images.githubusercontent.com/85444662/203097927-5a785b40-2a59-4d01-947f-0802b9cfc442.png">
 <img width="1134" alt="Screen Shot 2022-11-21 at 7 00 09 AM" src="https://user-images.githubusercontent.com/85444662/203097992-9051f6ea-df5d-4464-bb80-395b578f0bda.png">
+![Screen Shot 2022-11-21 at 7 53 53 AM](https://user-images.githubusercontent.com/85444662/203099702-4988a7a7-59c7-4144-a354-9df83f0568a8.png)
+![Screen Shot 2022-11-21 at 7 53 59 AM](https://user-images.githubusercontent.com/85444662/203099747-f40bdb1c-8721-4ad7-8142-5f5a9a48ab2d.png)
+
 
 #Projects
 * Users can create a project, fill in details of the desired skills, and choose coders who match their requirements.
