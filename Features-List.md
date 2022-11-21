@@ -14,6 +14,8 @@
 * Users who have an account can then sign up to be a Coder by creating a separate Coder profile.
 * Coders can view and edit their personal profile which displays their biography, experience, daily rate, and availability.
 * Coders can delete their profile should they no longer wish to offer their services.
+<img width="1201" alt="Screen Shot 2022-11-21 at 6 59 57 AM" src="https://user-images.githubusercontent.com/85444662/203101718-e0aadffe-2227-4b2a-a109-5b66e2cc1527.png">
+<img width="1086" alt="Screen Shot 2022-11-21 at 7 00 23 AM" src="https://user-images.githubusercontent.com/85444662/203101763-687091ea-27c1-4459-8782-982eb8a6905d.png">
 
 # Projects
 * Users can view their scheduled projects as well as their completed projects.
