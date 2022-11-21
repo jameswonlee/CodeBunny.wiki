@@ -21,7 +21,7 @@
 * Users can view their scheduled projects as well as their completed projects.
 * Users can create a new project with a Coder based on the coder's availability, daily rate, and areas of expertise.
 * Users can make edits to their project name, project details, and start and end dates.
-* Users can delete their project at any time.
+* Users can delete their projects at any time.
 
 <img width="1204" alt="Screen Shot 2022-11-21 at 6 59 28 AM" src="https://user-images.githubusercontent.com/85444662/203097795-80e08af2-02c1-47f2-8a0b-d
 <img width="1233" alt="Screen Shot 2022-11-21 at 6 59 40 AM" src="https://user-images.githubusercontent.com/85444662/203097817-7d04ce0a-c6b5-433e-9b2b-65345d26d37b.png">
@@ -42,11 +42,7 @@
 
 ![Screen Shot 2022-11-21 at 7 53 53 AM](https://user-images.githubusercontent.com/85444662/203100486-eaf27707-6d16-467f-9051-1ff45cf3b191.png)
 
-#Projects
-* Users can create a project, fill in details of the desired skills, and choose coders who match their requirements.
-* Users can edit their project details and delete them if required
-* Coders can view the jobs that are upcoming and completed
-* Users can view their upcoming projects and completed projects
+
 
 # Search Bar
 * Users can search keywords that pull results from Coder profiles.
