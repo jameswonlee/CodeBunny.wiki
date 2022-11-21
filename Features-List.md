@@ -23,6 +23,9 @@
 * Users can make edits to their project name, project details, and start and end dates.
 * Users can delete their projects at any time.
 
+![Screen Shot 2022-11-21 at 8 00 00 AM](https://user-images.githubusercontent.com/85444662/203101245-4cd9cd54-bb24-422b-9d20-29831bc9b47f.png)
+![Screen Shot 2022-11-21 at 8 00 50 AM](https://user-images.githubusercontent.com/85444662/203101336-e8f4f908-d8f2-48d2-b7a5-512ca6d746d8.png)
+
 <img width="1204" alt="Screen Shot 2022-11-21 at 6 59 28 AM" src="https://user-images.githubusercontent.com/85444662/203097795-80e08af2-02c1-47f2-8a0b-d
 <img width="1233" alt="Screen Shot 2022-11-21 at 6 59 40 AM" src="https://user-images.githubusercontent.com/85444662/203097817-7d04ce0a-c6b5-433e-9b2b-65345d26d37b.png">
 42313348a1b.png">
