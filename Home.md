@@ -8,7 +8,7 @@
 
 [Redux Store Shape](https://github.com/jameswonlee/CodeBunny/wiki/Redux-Store-Shape)
 
-[User Stories](https://github.com/jameswonlee/CodeBunny/wiki)
+[User Stories](https://github.com/jameswonlee/CodeBunny/wiki/User-Stories)
 
 
 
