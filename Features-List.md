@@ -11,7 +11,6 @@
 
 <img width="1239" alt="Screen Shot 2022-11-21 at 6 58 58 AM" src="https://user-images.githubusercontent.com/85444662/203097750-429b0d1c-f427-4901-a741-1dd3e89010fa.png">
 <img width="1226" alt="Screen Shot 2022-11-21 at 6 59 17 AM" src="https://user-images.githubusercontent.com/85444662/203097768-316c0b12-33a5-4baf-9b22-e69b41ff24a6.png">
-<img width="1086" alt="Screen Shot 2022-11-21 at 7 00 23 AM" src="https://user-images.githubusercontent.com/85444662/203098321-5617b24b-c238-41ed-833f-2cb28557df77.png">
 
 # Coders
 * Users who have an account can then sign up to be a Coder by creating a separate Coder profile.
